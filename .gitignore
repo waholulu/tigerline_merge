@@ -1,0 +1,23 @@
+# Data archives
+*.zip
+*.zip.part
+
+# ESRI Shapefiles (and common sidecar files)
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.qix
+*.fix
+*.sbn
+*.sbx
+*.shp.xml
+
+# Project-specific data folder
+tiger_bg_2025_zips/
+
+# Jupyter
+.ipynb_checkpoints/
+
+
