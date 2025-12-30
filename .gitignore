@@ -13,11 +13,13 @@
 *.sbn
 *.sbx
 *.shp.xml
+*.gpkg
 
 # Project-specific data folder
 tiger_bg_2025_zips/
 
 # Jupyter
 .ipynb_checkpoints/
+
 
 
